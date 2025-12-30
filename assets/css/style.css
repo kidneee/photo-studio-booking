@@ -1,0 +1,72 @@
+@charset "UTF-8";
+
+:root {
+  /* Font Family */
+  --font-serif: 'Noto Serif JP', serif;
+  --font-sans: 'Noto Sans JP', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+
+  /* Heading */
+  --fs-h1-pc: clamp(1.5rem, 3.33vw, 3rem);
+  --fs-h1-tab: 2.5rem;
+  --fs-h1-sp: 2rem;
+
+  --fs-h2-pc: clamp(1rem, 2.22vw, 2rem);
+  --fs-h2-tab: 1.75rem;
+  --fs-h2-sp: 1.5rem;
+
+  --fs-h3-pc: clamp(0.875rem, 1.39vw, 1.25rem);
+  --fs-h3-tab: 1.125rem;
+  --fs-h3-sp: 1rem;
+
+  /* Body */
+  --fs-body-pc: clamp(0.75rem, 1.11vw, 1rem);
+  --fs-body-tab: 0.9375rem;
+  --fs-body-sp: 0.875rem;
+
+  /* UI */
+  --fs-button-pc: clamp(0.625rem, 0.97vw, 0.875rem);
+  --fs-button-sp: 0.8125rem;
+  --fs-label: 0.75rem;
+
+  /* Line height */
+  --lh-h1: 1.4;
+  --lh-h2: 1.5;
+  --lh-h3: 1.6;
+  --lh-body: 1.8;
+}
+
+/* ============================
+*  Components
+* ========================== */
+.c-heading--h1 {
+  font-family: var(--font-serif);
+  line-height: var(--lh-h1);
+}
+
+.c-heading--h2 {
+  font-family: var(--font-serif);
+  line-height: var(--lh-h2);
+}
+
+.c-heading--h3 {
+  font-family: var(--font-serif);
+  line-height: var(--lh-h3);
+}
+
+.c-text {
+  font-family: var(--font-sans);
+  line-height: var(--lh-body);
+}
+
+.c-button {
+  font-family: var(--font-sans);
+  letter-spacing: 0.08em;
+}
+
+.c-section-label {
+  font-family: var(--font-ui);
+  font-size: var(--fs-label);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
